@@ -137,7 +137,6 @@ Public:
 
 ### 11. Disconnect from server
 
-Each client (leaving a group is not the same as disconnecting):
 ```
 %exit
 ```
